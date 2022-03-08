@@ -1,3 +1,7 @@
+## What are Endpoints?
+
+Endpoints are any client or server. When endpoints are referred to in this documentation, it means the client and the server.
+
 ## What is the EndpointBuilder
 ``EndpointBuilder`` passes options to endpoints. To create a new instance:
 
