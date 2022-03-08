@@ -42,11 +42,6 @@ EndpointBuilder builder = EndpointBuilder.builder()
     * default: ``null`` (disabled)
 
 #### Timeout options:
-* ``timeout(int writeTimeout, int readTimeout)``
-    * default: disabled (write-timeout: ``15``, read-timeout: ``0``) 
-    * ``0`` = disabled
-* ``disableTimeouts()``
-    * disable usage of ``IdleStateHandler`` and timeout-events 
 
 What does mean ``ReadTimeout`` and ``WriteTimeout``?
 
@@ -55,6 +50,12 @@ from the client to the server, a WriteTimeout is thrown.
 
 If after the time (``readTimeout`` in seconds) no object has been transferred 
 from the server to the client, a ReadTimeout is thrown.
+
+* ``timeout(int writeTimeout, int readTimeout)``
+    * default: disabled (write-timeout: ``15``, read-timeout: ``0``) 
+    * ``0`` = disabled
+* ``disableTimeouts()``
+    * disable usage of ``IdleStateHandler`` and timeout-events 
 
 Default behaviour:
 * ``WriteTimeout``
