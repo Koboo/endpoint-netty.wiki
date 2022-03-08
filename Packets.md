@@ -1,6 +1,3 @@
-
-# Packets
-
 ## How to create Packets
 This is a sample ``EndpointPacket`` with a ``String``, a ``long``, and a ``byte[]`` as attributes.
 Each attribute of a ``EndpointPacket`` must be written/read independently to/from the ``ByteBuf``.
