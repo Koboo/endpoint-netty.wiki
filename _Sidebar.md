@@ -1,4 +1,4 @@
-* [Home](https://github.com/Koboo/endpoint-netty/wiki)
+* [Overview](https://github.com/Koboo/endpoint-netty/wiki)
   * [Endpoints](https://github.com/Koboo/endpoint-netty/wiki#endpoints)
   * [Packets](https://github.com/Koboo/endpoint-netty/wiki#packets)
   * [Events](https://github.com/Koboo/endpoint-netty/wiki#events)
