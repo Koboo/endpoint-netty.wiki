@@ -1,4 +1,3 @@
-
 ## What is the EndpointBuilder
 ``EndpointBuilder`` passes options to endpoints. To create a new instance:
 
