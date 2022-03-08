@@ -1,6 +1,6 @@
 Welcome to the endpoint-netty wiki!
 
-For (Build and Download)[https://github.com/Koboo/endpoint-netty#build-from-source] please refer to the README.md.
+For [build and download](https://github.com/Koboo/endpoint-netty#build-from-source) please refer to the README.md.
 
 ## Overview
 
